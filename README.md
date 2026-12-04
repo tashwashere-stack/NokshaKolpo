@@ -46,7 +46,7 @@ npm run dev        # http://localhost:3000
 | Command | Purpose |
 |---|---|
 | `npm run lint` | ESLint (Next.js core-web-vitals + TypeScript) |
-| `npm run typecheck` | `tsc --noEmit` |
+| `npm run typecheck` | `next typegen && tsc --noEmit` |
 | `npm run build` | Static export to `out/` |
 
 Requires Node.js ≥ 20.9; `.nvmrc` pins 22.

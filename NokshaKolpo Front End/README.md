@@ -79,7 +79,7 @@ cd "NokshaKolpo Front End"   # from the repository root
 npm ci
 npm run dev          # http://localhost:3000
 npm run lint         # ESLint (next/core-web-vitals + typescript)
-npm run typecheck    # tsc --noEmit
+npm run typecheck    # next typegen && tsc --noEmit
 npm run build        # static site in ./out
 ```
 
