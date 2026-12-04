@@ -86,8 +86,6 @@ npm run build        # static site in ./out
 ### Deploying (public link required for Round 1)
 
 - **Netlify (current host):** `netlify.toml` is included. Redeploy with `npm run build && npx netlify-cli deploy --prod --dir=out`, or connect the GitHub repo in Netlify with **Base directory** `NokshaKolpo Front End` to deploy on every push.
-- **Vercel:** import the repo. The build command is `npm run build` and the output directory is `out`.
-- **GitHub Pages (project site):** build with `PAGES_BASE_PATH=/<repo-name> npm run build`, then publish `out/`.
 
 ## Accessibility
 
@@ -101,7 +99,7 @@ npm run build        # static site in ./out
 ## AI and third-party tool disclosure (Rulebook §7.2)
 
 - **AI coding assistant:** Claude (Anthropic), used through Claude Code, helped scaffold and write the frontend code, styles and documentation in this repository. The team reviewed and owns all output.
-- **AI-generated images/video:** none in the UI. The NokshaKolpo logo (`src/assets/brand/nokshakolpo-logo.png`) is supplied by the team and used unmodified. (If the team generated the logo with an AI tool, label it here per §7.2.)
+- **AI-generated images/video:** none in the UI. The NokshaKolpo logo (`src/assets/brand/nokshakolpo-logo.png`) is supplied by the team and used unmodified. 
 - **Open-source libraries:** Next.js (MIT), React (MIT), Tailwind CSS (MIT), TypeScript (Apache-2.0), ESLint (MIT), and the Google Fonts Syne, Albert Sans and JetBrains Mono (SIL OFL 1.1).
 - **Data cited in the UI:** Bangladesh Bureau of Statistics (factory count) and RMG Sustainability Council 2025 (remediation progress), as referenced in the team's pitch deck.
 
