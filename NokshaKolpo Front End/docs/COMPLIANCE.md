@@ -11,7 +11,7 @@ Status of this frontend repository against the rules that apply to it. The rule 
 | §3.2 (4) | **Publicly accessible deployed link** (Vercel, Netlify, GitHub Pages…) | ✅ https://nokshakolpo.netlify.app (Netlify, public). |
 | §3.4 | Mockup "clearly demonstrates the core user flow" (15% of the score) | ✅ `/planner/` covers inputs → layout → safety checklist → evacuation. |
 | §5.3 | No pre-built backend logic, database schemas, API integrations or AI/ML models before 11 Dec | ✅ No backend, API, database or ML code. Planner results are fixtures. The customizer's predicted score is a deterministic in-browser heuristic (`src/lib/customizer/evaluate.ts`: grid flood-fill + corridor widths), labelled in the UI and code as a preview, not the CP-SAT/Shapely engine or the XGBoost model. Tier gating is a simulated `localStorage` value, not auth. ⚠️ If the organisers read "geometry logic" strictly, ask them whether a client-side heuristic is allowed in the Round 1 mockup. |
-| §3.2 (1), (2) | ✅ Pitch deck PDF (≤ 7 pages, "Anyone with the link") and YouTube pitch (≤ 3 min) | Outside this repo. 
+| §3.2 (1), (2) | Pitch deck PDF (≤ 7 pages, "Anyone with the link") and YouTube pitch (≤ 3 min) | ✅ Outside this repo. 
 
 ## General rules
 
